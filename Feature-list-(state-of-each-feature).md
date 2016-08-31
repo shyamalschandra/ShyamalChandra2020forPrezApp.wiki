@@ -66,4 +66,4 @@ Global leaderboards
 * Bumper sticker
 * Personally autographed letter or photo
 * Chance to talk to Jill personally on the phone
-* Chance to get Jill to personally answer questions* 1. 
+* Chance to get Jill to personally answer questions
