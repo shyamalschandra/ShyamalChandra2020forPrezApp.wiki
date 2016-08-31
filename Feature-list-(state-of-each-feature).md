@@ -67,3 +67,5 @@ Global leaderboards
 * Personally autographed letter or photo
 * Chance to talk to Jill personally on the phone
 * Chance to get Jill to personally answer questions
+
+Source of initial version of list: Keavon Chambers (keavon@keavon.com)
