@@ -1,22 +1,22 @@
 On the To Do List for the JillSteinApp!
 
-Account
+**Account**
 * Links with Jill2016.com account (hyperlinks)
 * Accrues points for support (gamification -- need to research this more)
 * Ranks for points (ranking algorithms -- need to research this more)
 * Collects achievements for doing actions (gamification -- need to research this more)
 
-Daily Quest
+**Daily Quest**
 * Read a message of the day from Jill (procure a group of bloggers to develop daily content about Jill Stein)
 * Make 5 phone calls (connect a VoIP service to the Jill Stein calling system)
 
-Leaderboards
+**Leaderboards**
 * Compare and compete with social media friends (create a social network inside the app)
 * Local leaderboard (organized to show friends, congressional district, distance radius, or state) -- different levels of competition
 Global leaderboards
 * 3 leaderboards might be too much. For a start, a global one would be fine.
 
-Phone Banking
+**Phone Banking**
 * Connect with WebRTC for VoIP calling, if possible
 * Connect by calling a displayed number
 * Connect by entering your number to be called
@@ -26,13 +26,13 @@ Phone Banking
 * Responses to the script automatically answer call result data
 * Call sponsorship visualization where callers can see money donated after each call made
 
-Social Media
+**Social Media**
 * Retweet Jill
 * Tweet with #JillWill
 * Share JillWill.com
 * Create a tweet (Get extra points when this tweet is shared)
 
-Achievements
+**Achievements**
 * Make your first call
 * Make calls every day for a week
 * Invite a friend
@@ -40,28 +40,28 @@ Achievements
 * Attend an event
 * Attend a rally
 
-Event Map
+**Event Map**
 * Search for nearby events
 * Get notifications for nearby events
 * RSVP for events and get reminder notifications
-* Host an event
+* Host an**Account** event
 
-Donate
+**Donate**
 * Integrated donate button in the app
 * Donations translate to bonus points
 * Donors can have their money go to sponsoring callers and give their bonus points to callers
 
-Points
+**Points**
 * Earned for completing daily quests
 * Earned for getting achievements
 * Earned for making calls
 * Earned for referring friends
 
-Ranks
+**Ranks**
 * Accounts level up based on total points owned
 * Rewards unlock for reaching certain levels
 
-Rewards
+**Rewards**
 * Similar to Kickstarter or Patreon rewards for reaching certain ranks, leaderboard positions, or spending points
 * Bumper sticker
 * Personally autographed letter or photo
